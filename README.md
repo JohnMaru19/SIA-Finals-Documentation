@@ -313,14 +313,3 @@ To add a movie, send a POST request with a JSON body to:
 POST http://localhost:3000/movies
 ```
 
-## Important Notes
-
-- All data is stored in Firebase Firestore.
-- The API uses JSON for request and response data.
-- The `:id` parameter in the URL refers to the Firestore document ID.
-- Numeric identifiers such as `movieId`, `actorId`, and `genreId` are separate fields stored inside documents.
-- Each collection has its own controller and route file.
-
-## Author
-
-Developed as a Movie Collection API project using Express.js and Firebase Firestore.
