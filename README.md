@@ -246,7 +246,6 @@ Base Endpoint: `/reviews`
 You can test the API endpoints using:
 
 - Postman
-- Thunder Client
 - Browser (for GET requests)
 
 For example, to retrieve all movies:
